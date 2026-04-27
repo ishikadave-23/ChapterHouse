@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutCategories"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAFAFA"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/layoutTopBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_arrow_back"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:id="@+id/tvCategoriesTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Categories"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#000"
+            android:layout_marginStart="12dp" />
+    </LinearLayout>
+
+    <!-- Replace GridLayout with LinearLayout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_marginTop="24dp">
+
+        <!-- Row 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <!-- Fiction -->
+            <LinearLayout
+                android:id="@+id/btnFiction"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/category_bg"
+                android:padding="12dp"
+                android:layout_marginEnd="6dp">
+
+                <ImageView
+                    android:id="@+id/imgFiction"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/b1"
+                    android:contentDescription="Fiction" />
+
+                <TextView
+                    android:id="@+id/tvFiction"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Fiction"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textColor="#000"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+
+            <!-- Science -->
+            <LinearLayout
+                android:id="@+id/btnScience"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/category_bg"
+                android:padding="12dp"
+                android:layout_marginStart="6dp">
+
+                <ImageView
+                    android:id="@+id/imgScience"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/b2"
+                    android:contentDescription="Science" />
+
+                <TextView
+                    android:id="@+id/tvScience"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Science"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textColor="#000"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Row 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <!-- Technology -->
+            <LinearLayout
+                android:id="@+id/btnTechnology"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/category_bg"
+                android:padding="12dp"
+                android:layout_marginEnd="6dp">
+
+                <ImageView
+                    android:id="@+id/imgTechnology"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/b3"
+                    android:contentDescription="Technology" />
+
+                <TextView
+                    android:id="@+id/tvTechnology"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Technology"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textColor="#000"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+
+            <!-- Romance -->
+            <LinearLayout
+                android:id="@+id/btnRomance"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/category_bg"
+                android:padding="12dp"
+                android:layout_marginStart="6dp">
+
+                <ImageView
+                    android:id="@+id/imgRomance"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/b4"
+                    android:contentDescription="Romance" />
+
+                <TextView
+                    android:id="@+id/tvRomance"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Romance"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textColor="#000"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Row 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <!-- History -->
+            <LinearLayout
+                android:id="@+id/btnHistory"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/category_bg"
+                android:padding="12dp"
+                android:layout_marginEnd="6dp">
+
+                <ImageView
+                    android:id="@+id/imgHistory"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/b5"
+                    android:contentDescription="History" />
+
+                <TextView
+                    android:id="@+id/tvHistory"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="History"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textColor="#000"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+
+            <!-- Mystery -->
+            <LinearLayout
+                android:id="@+id/btnMystery"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/category_bg"
+                android:padding="12dp"
+                android:layout_marginStart="6dp">
+
+                <ImageView
+                    android:id="@+id/imgMystery"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/b6"
+                    android:contentDescription="Mystery" />
+
+                <TextView
+                    android:id="@+id/tvMystery"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mystery"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textColor="#000"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

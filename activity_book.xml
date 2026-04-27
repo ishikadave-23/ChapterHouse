@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAFAFA"
+    android:padding="16dp">
+
+    <!-- Top Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_arrow_back"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:id="@+id/tvCategoryTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Books"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#000"
+            android:layout_marginStart="12dp" />
+
+    </LinearLayout>
+
+    <!-- Books Container -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/booksContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <!-- Book 1 Card -->
+            <LinearLayout
+                android:id="@+id/book1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/book_item_bg"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp"
+                android:elevation="4dp"
+                android:backgroundTint="#FFFFFF"
+                android:gravity="center">
+
+                <!-- Book Image Center -->
+                <ImageView
+                    android:id="@+id/imgBook1"
+                    android:layout_width="120dp"
+                    android:layout_height="160dp"
+                    android:src="@drawable/b1"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Book cover"
+                    android:layout_gravity="center"
+                    android:layout_marginBottom="12dp" />
+
+                <!-- Book Details -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tvBook1Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Book Title 1"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:gravity="center" />
+
+                    <TextView
+                        android:id="@+id/tvBook1Author"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Author Name"
+                        android:textSize="14sp"
+                        android:textColor="#666"
+                        android:layout_marginTop="4dp"
+                        android:gravity="center" />
+
+                    <TextView
+                        android:id="@+id/tvBook1Description"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Long description of the book will appear here. This is a comprehensive description that gives readers all the details they need about the book's content, themes, and storyline without needing to click any view details button."
+                        android:textSize="12sp"
+                        android:textColor="#444"
+                        android:layout_marginTop="12dp"
+                        android:lineSpacingExtra="2dp"
+                        android:gravity="center"
+                        android:textAlignment="center" />
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Book 2 Card -->
+            <LinearLayout
+                android:id="@+id/book2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/book_item_bg"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp"
+                android:elevation="4dp"
+                android:backgroundTint="#FFFFFF"
+                android:gravity="center">
+
+                <!-- Book Image Center -->
+                <ImageView
+                    android:id="@+id/imgBook2"
+                    android:layout_width="120dp"
+                    android:layout_height="160dp"
+                    android:src="@drawable/b2"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Book cover"
+                    android:layout_gravity="center"
+                    android:layout_marginBottom="12dp" />
+
+                <!-- Book Details -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tvBook2Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Book Title 2"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:gravity="center" />
+
+                    <TextView
+                        android:id="@+id/tvBook2Author"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Author Name"
+                        android:textSize="14sp"
+                        android:textColor="#666"
+                        android:layout_marginTop="4dp"
+                        android:gravity="center" />
+
+                    <TextView
+                        android:id="@+id/tvBook2Description"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Long description of the book will appear here. This is a comprehensive description that gives readers all the details they need about the book's content, themes, and storyline without needing to click any view details button."
+                        android:textSize="12sp"
+                        android:textColor="#444"
+                        android:layout_marginTop="12dp"
+                        android:lineSpacingExtra="2dp"
+                        android:gravity="center"
+                        android:textAlignment="center" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Book 3 Card -->
+            <LinearLayout
+                android:id="@+id/book3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/book_item_bg"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp"
+                android:elevation="4dp"
+                android:backgroundTint="#FFFFFF"
+                android:gravity="center">
+
+                <!-- Book Image Center -->
+                <ImageView
+                    android:id="@+id/imgBook3"
+                    android:layout_width="120dp"
+                    android:layout_height="160dp"
+                    android:src="@drawable/b3"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Book cover"
+                    android:layout_gravity="center"
+                    android:layout_marginBottom="12dp" />
+
+                <!-- Book Details -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tvBook3Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Book Title 3"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:gravity="center" />
+
+                    <TextView
+                        android:id="@+id/tvBook3Author"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Author Name"
+                        android:textSize="14sp"
+                        android:textColor="#666"
+                        android:layout_marginTop="4dp"
+                        android:gravity="center" />
+
+                    <TextView
+                        android:id="@+id/tvBook3Description"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Long description of the book will appear here. This is a comprehensive description that gives readers all the details they need about the book's content, themes, and storyline without needing to click any view details button."
+                        android:textSize="12sp"
+                        android:textColor="#444"
+                        android:layout_marginTop="12dp"
+                        android:lineSpacingExtra="2dp"
+                        android:gravity="center"
+                        android:textAlignment="center" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

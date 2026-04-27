@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- MAIN CONTENT -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Toolbar -->
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/black"
+            android:title="Chapter House"
+            android:titleTextColor="@android:color/white" />
+
+        <!-- Search Bar -->
+        <androidx.appcompat.widget.SearchView
+            android:id="@+id/searchView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/primary_gradient_end"
+            android:queryHint="Search for books..."
+            android:layout_margin="8dp"/>
+
+        <!-- Scrollable Book Grid -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <GridLayout
+                android:id="@+id/gridLayoutBooks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:alignmentMode="alignMargins"
+                android:columnCount="2"
+                android:padding="8dp">
+
+                <!-- Book 1 -->
+                <LinearLayout
+                    android:id="@+id/book1Layout"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/book_item_bg"
+                    android:padding="8dp">
+
+                    <ImageView
+                        android:id="@+id/bookImage1"
+                        android:layout_width="120dp"
+                        android:layout_height="160dp"
+                        android:src="@drawable/b1" />
+
+                    <TextView
+                        android:id="@+id/bookTitle1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="The Silent Sea"
+                        android:textStyle="bold"
+                        android:paddingTop="8dp" />
+
+                    <Button
+                        android:id="@+id/btnBook1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:text="View Details" />
+                </LinearLayout>
+
+                <!-- Book 2 -->
+                <LinearLayout
+                    android:id="@+id/book2Layout"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/book_item_bg"
+                    android:padding="8dp">
+
+                    <ImageView
+                        android:id="@+id/bookImage2"
+                        android:layout_width="120dp"
+                        android:layout_height="160dp"
+                        android:src="@drawable/b2" />
+
+                    <TextView
+                        android:id="@+id/bookTitle2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Atomic Habits"
+                        android:textStyle="bold"
+                        android:paddingTop="8dp" />
+
+                    <Button
+                        android:id="@+id/btnBook2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:text="View Details" />
+                </LinearLayout>
+
+                <!-- Book 3 -->
+                <LinearLayout
+                    android:id="@+id/book3Layout"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/book_item_bg"
+                    android:padding="8dp">
+
+                    <ImageView
+                        android:id="@+id/bookImage3"
+                        android:layout_width="120dp"
+                        android:layout_height="160dp"
+                        android:src="@drawable/b3" />
+
+                    <TextView
+                        android:id="@+id/bookTitle3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="The Alchemist"
+                        android:textStyle="bold"
+                        android:paddingTop="8dp" />
+
+                    <Button
+                        android:id="@+id/btnBook3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:text="View Details" />
+                </LinearLayout>
+
+                <!-- Book 4 -->
+                <LinearLayout
+                    android:id="@+id/book4Layout"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/book_item_bg"
+                    android:padding="8dp">
+
+                    <ImageView
+                        android:id="@+id/bookImage4"
+                        android:layout_width="120dp"
+                        android:layout_height="160dp"
+                        android:src="@drawable/b4" />
+
+                    <TextView
+                        android:id="@+id/bookTitle4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Becoming"
+                        android:textStyle="bold"
+                        android:paddingTop="8dp" />
+
+                    <Button
+                        android:id="@+id/btnBook4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:text="View Details" />
+                </LinearLayout>
+
+                <!-- Book 5 -->
+                <LinearLayout
+                    android:id="@+id/book5Layout"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/book_item_bg"
+                    android:padding="8dp">
+
+                    <ImageView
+                        android:id="@+id/bookImage5"
+                        android:layout_width="120dp"
+                        android:layout_height="160dp"
+                        android:src="@drawable/b5" />
+
+                    <TextView
+                        android:id="@+id/bookTitle5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Harry Potter"
+                        android:textStyle="bold"
+                        android:paddingTop="8dp" />
+
+                    <Button
+                        android:id="@+id/btnBook5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:text="View Details" />
+                </LinearLayout>
+
+                <!-- Book 6 -->
+                <LinearLayout
+                    android:id="@+id/book6Layout"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/book_item_bg"
+                    android:padding="8dp">
+
+                    <ImageView
+                        android:id="@+id/bookImage6"
+                        android:layout_width="120dp"
+                        android:layout_height="160dp"
+                        android:src="@drawable/b6" />
+
+                    <TextView
+                        android:id="@+id/bookTitle6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="The Power of Now"
+                        android:textStyle="bold"
+                        android:paddingTop="8dp" />
+
+                    <Button
+                        android:id="@+id/btnBook6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:text="View Details" />
+                </LinearLayout>
+
+                <!-- Book 7 -->
+                <LinearLayout
+                    android:id="@+id/book7Layout"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/book_item_bg"
+                    android:padding="8dp">
+
+                    <ImageView
+                        android:id="@+id/bookImage7"
+                        android:layout_width="120dp"
+                        android:layout_height="160dp"
+                        android:src="@drawable/b7" />
+
+                    <TextView
+                        android:id="@+id/bookTitle7"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Rich Dad Poor Dad"
+                        android:textStyle="bold"
+                        android:paddingTop="8dp" />
+
+                    <Button
+                        android:id="@+id/btnBook7"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:text="View Details" />
+                </LinearLayout>
+
+                <!-- Book 8 -->
+                <LinearLayout
+                    android:id="@+id/book8Layout"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/book_item_bg"
+                    android:padding="8dp">
+
+                    <ImageView
+                        android:id="@+id/bookImage8"
+                        android:layout_width="120dp"
+                        android:layout_height="160dp"
+                        android:src="@drawable/b8" />
+
+                    <TextView
+                        android:id="@+id/bookTitle8"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="The 7 Habits"
+                        android:textStyle="bold"
+                        android:paddingTop="8dp" />
+
+                    <Button
+                        android:id="@+id/btnBook8"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:text="View Details" />
+                </LinearLayout>
+
+                <!-- Book 9 -->
+                <LinearLayout
+                    android:id="@+id/book9Layout"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/book_item_bg"
+                    android:padding="8dp">
+
+                    <ImageView
+                        android:id="@+id/bookImage9"
+                        android:layout_width="120dp"
+                        android:layout_height="160dp"
+                        android:src="@drawable/b9" />
+
+                    <TextView
+                        android:id="@+id/bookTitle9"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Think Like a Monk"
+                        android:textStyle="bold"
+                        android:paddingTop="8dp" />
+
+                    <Button
+                        android:id="@+id/btnBook9"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:text="View Details" />
+                </LinearLayout>
+
+                <!-- Book 10 -->
+                <LinearLayout
+                    android:id="@+id/book10Layout"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/book_item_bg"
+                    android:padding="8dp">
+
+                    <ImageView
+                        android:id="@+id/bookImage10"
+                        android:layout_width="120dp"
+                        android:layout_height="160dp"
+                        android:src="@drawable/b10" />
+
+                    <TextView
+                        android:id="@+id/bookTitle10"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="It Ends With Us"
+                        android:textStyle="bold"
+                        android:paddingTop="8dp" />
+
+                    <Button
+                        android:id="@+id/btnBook10"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:text="View Details" />
+                </LinearLayout>
+
+                <!-- Book 11 -->
+                <LinearLayout
+                    android:id="@+id/book11Layout"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/book_item_bg"
+                    android:padding="8dp">
+
+                    <ImageView
+                        android:id="@+id/bookImage11"
+                        android:layout_width="120dp"
+                        android:layout_height="160dp"
+                        android:src="@drawable/b11" />
+
+                    <TextView
+                        android:id="@+id/bookTitle11"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="The Psychology of Money"
+                        android:textStyle="bold"
+                        android:paddingTop="8dp" />
+
+                    <Button
+                        android:id="@+id/btnBook11"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:text="View Details" />
+                </LinearLayout>
+
+                <!-- Book 12 -->
+                <LinearLayout
+                    android:id="@+id/book12Layout"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/book_item_bg"
+                    android:padding="8dp">
+
+                    <ImageView
+                        android:id="@+id/bookImage12"
+                        android:layout_width="120dp"
+                        android:layout_height="160dp"
+                        android:src="@drawable/b12" />
+
+                    <TextView
+                        android:id="@+id/bookTitle12"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Wings of Fire"
+                        android:textStyle="bold"
+                        android:paddingTop="8dp" />
+
+                    <Button
+                        android:id="@+id/btnBook12"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:text="View Details" />
+                </LinearLayout>
+
+            </GridLayout>
+        </ScrollView>
+    </LinearLayout>
+
+    <!-- NAVIGATION DRAWER -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:menu="@menu/drawer_menu" />
+
+</androidx.drawerlayout.widget.DrawerLayout>

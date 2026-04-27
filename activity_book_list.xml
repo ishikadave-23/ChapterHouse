@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvCategoryTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Category"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#000"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Book 1 -->
+        <LinearLayout
+            android:id="@+id/book1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="8dp"
+            android:background="@drawable/category_bg"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imgBook1"
+                android:layout_width="100dp"
+                android:layout_height="130dp"
+                android:src="@drawable/b1" />
+
+            <TextView
+                android:id="@+id/tvBook1"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="16dp"
+                android:gravity="center_vertical"
+                android:text="Book Title 1"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Book 2 -->
+        <LinearLayout
+            android:id="@+id/book2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="8dp"
+            android:background="@drawable/category_bg"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imgBook2"
+                android:layout_width="100dp"
+                android:layout_height="130dp"
+                android:src="@drawable/b2" />
+
+            <TextView
+                android:id="@+id/tvBook2"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="16dp"
+                android:gravity="center_vertical"
+                android:text="Book Title 2"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Book 3 -->
+        <LinearLayout
+            android:id="@+id/book3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="8dp"
+            android:background="@drawable/category_bg">
+
+            <ImageView
+                android:id="@+id/imgBook3"
+                android:layout_width="100dp"
+                android:layout_height="130dp"
+                android:src="@drawable/b3" />
+
+            <TextView
+                android:id="@+id/tvBook3"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="16dp"
+                android:gravity="center_vertical"
+                android:text="Book Title 3"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
